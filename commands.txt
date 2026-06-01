@@ -1,0 +1,2 @@
+docker compose run --rm web-server python manage.py migrate
+docker compose run --rm web-server python manage.py createsuperuser
